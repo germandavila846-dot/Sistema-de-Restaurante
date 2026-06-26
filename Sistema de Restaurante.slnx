@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugLocal" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="../RestaurantReports/RestaurantReports.rptproj">
+    <Deploy Solution="Debug|*" />
+    <Deploy Solution="Release|*" />
+  </Project>
+  <Project Path="Sistema de Restaurante.csproj" Id="8f43a492-0a9a-453f-b48a-da070065e977">
+    <BuildType Solution="DebugLocal|*" Project="Debug" />
+  </Project>
+</Solution>
